@@ -1,0 +1,19 @@
+{
+  "title": "Temporal Associations Between Sentiment and Economic Indicators: A Convergent Cross Mapping Analysis of Historical Discourse",
+  "abstract": "Understanding the relationship between economic conditions and public sentiment represents a fundamental question in computational social science and digital humanities. This study employs Convergent Cross Mapping (CCM), a nonlinear time-series analysis method, to examine temporal associations between macroeconomic factors—GDP per capita and Life Expectancy—and sentiment trends in historical newspaper discourse (1850–1963). Unlike traditional correlation-based methods, CCM enables us to assess whether changes in economic indicators are associated with shifts in sentiment over time, while acknowledging the limitations of inferring causation from observational data. Our results suggest that while GDP and Life Expectancy exhibit weak associations with sentiment, the frequency of mentions of key terms shows stronger temporal relationships with sentiment patterns. These findings highlight the complexity of historical discourse and suggest that sentiment patterns may be more closely associated with the intensity of public discussion than with direct economic conditions alone. This work contributes to digital humanities research by demonstrating how nonlinear time-series methods can reveal temporal patterns in historical discourse that linear models cannot detect. The application of CCM to historical sentiment data shows that the relationship between economic conditions, discourse intensity, and sentiment involves complex nonlinear dynamics that standard correlation and regression analyses would miss. Our methodological contribution advances digital humanities research by providing a new approach for analyzing temporal relationships in large-scale historical text corpora, while our substantive findings suggest that public sentiment in historical newspapers tracks how much a topic occupies public attention more closely than it tracks economic conditions, indicating that discursive cycles may be more important than economic fundamentals in shaping public sentiment.",
+  "keywords": "digital humanities; sentiment analysis; time series analysis; Convergent Cross Mapping; historical discourse; economic indicators",
+  "authors": [
+    {
+      "name": "Kyle Jones",
+      "affiliation": "University of Oklahoma",
+      "email": "kyletjones@gmail.com",
+      "corresponding": true
+    }
+  ],
+  
+  "article_type": "Research Article",
+  "competing_interests": "The author declares no competing interests.",
+  "data_availability": "To ensure reproducibility and transparency, the annual time-series data and analysis code are available in a public repository. The dataset includes sentiment scores, term frequencies, GDP per capita, and life expectancy data for the period 1850–1963. All code used for CCM analysis, data preprocessing, and visualization is available. The repository is hosted on GitHub and archived on the Open Science Framework (OSF) to satisfy journal data availability requirements. This ensures that all results can be reproduced and extended by other researchers.",
+  "acknowledgments": "We thank American University and Databricks, Inc. for their support of this research."
+}
+
