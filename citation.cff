@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as described here."
+title: "Sentiment-Economic Analysis: Convergent Cross Mapping Toolkit"
+version: "0.1.0"
+type: software
+authors:
+  - family-names: "Jones"
+    given-names: "Kyle"
+    affiliation: "University of Oklahoma"
+    email: "kyletjones@gmail.com"
+abstract: >
+  Toolkit for analyzing how economic indicators and public sentiment co-evolve
+  in historical newspaper discourse using Convergent Cross Mapping (CCM).
+keywords:
+  - digital humanities
+  - sentiment analysis
+  - time series analysis
+  - convergent cross mapping
+  - historical discourse
+  - economic indicators
+license: "MIT"
+repository-code: "https://github.com/kylejones200/2025-sentiment_economic_analysis-dh"
+preferred-citation:
+  type: article
+  title: "Temporal Associations Between Sentiment and Economic Indicators: A Convergent Cross Mapping Analysis of Historical Discourse"
+  authors:
+    - family-names: "Jones"
+      given-names: "Kyle"
+      affiliation: "University of Oklahoma"
+      email: "kyletjones@gmail.com"
+  year: 2025
+
